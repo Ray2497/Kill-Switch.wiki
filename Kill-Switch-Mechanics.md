@@ -1,0 +1,1 @@
+Kill Switch is a first person game, where the screen represents the character's(ADD CHARACTER WIKI LINK) view, using their character, the player(ADD PLAYER MECHANICS WIKI LINK) is slated to complete a series of puzzled
