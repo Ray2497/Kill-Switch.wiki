@@ -2,7 +2,7 @@
 ###  ***
 
 ###  [[Puzzles]]
-###* [[Rooms]]
-###* [[Levels]]
+### * [[Rooms]]
+### * [[Levels]]
 ### [[PLAYER]]
 ### [[page 2]]
