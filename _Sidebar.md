@@ -1,10 +1,6 @@
-# A collapsible section with markdown
-<details>
-  <summary>Click to expand!</summary>
-  
-  ## Heading
-  1. A numbered
-  2. list
-     * With some
-     * Sub bullets
-</details>
+[[Home]]
+ - [[page 1]]
+ - - [[page about page 1]]
+ - - - [[page about page about page 1]]
+ - - [[another page about page 1]]
+ - [[page 2]]
