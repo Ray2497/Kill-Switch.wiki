@@ -1,6 +1,10 @@
-[[Home]] 
-* [[PAGE 1]]
-* * [[PAGE ABOUT PAGE 1]]
-* * * [[PAGE ABOUT PAGE ABOUT PAGE 1]]
-* * [[ANOTHER THING ABOUT PAGE 1]]
-* [[PAGE 2]]
+# A collapsible section with markdown
+<details>
+  <summary>Click to expand!</summary>
+  
+  ## Heading
+  1. A numbered
+  2. list
+     * With some
+     * Sub bullets
+</details>
