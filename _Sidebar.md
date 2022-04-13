@@ -1,2 +1,2 @@
-#[[Home]] 
-*[[ITEMS]]
+[[Home]] 
+[[ITEMS]]
