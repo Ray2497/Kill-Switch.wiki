@@ -2,5 +2,5 @@
  - [[Puzzles]]
  - - [[Rooms]]
  - - - [[Levels]]
- - - [[another page about page 1]]
+ - [[PLAYER]]
  - [[page 2]]
