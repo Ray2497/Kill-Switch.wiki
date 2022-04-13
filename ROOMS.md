@@ -4,3 +4,5 @@ within each room, there will be a mixture of Puzzles (puzzle links here) and Ite
 
 The rooms are designed to be reminiscent of A hotel hallway, with endlessly repeatable patterns, echoing endlessly through the player's play experience.
 
+some rooms may be connected to one another, and the player will complete multiple sequential rooms in order to complete a single level (level link here)
+
