@@ -1,1 +1,1 @@
-[Home] (https://github.com/Ray2497/Kill-Switch/wiki)
+[[Home]]
