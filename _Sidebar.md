@@ -1,8 +1,8 @@
 ### [[Home]]
-###  ***
+ ***
 
 ###  [[Puzzles]]
  * ###  [[Rooms]]
- * [[Levels]]
+ * ### [[Levels]]
 ### [[PLAYER]]
 ### [[page 2]]
