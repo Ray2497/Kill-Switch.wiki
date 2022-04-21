@@ -1,7 +1,7 @@
 ### [[Home]]
  ***
 <details> 
- <summary>[[Kill Switch Mechanics]]</summary>
+ <summary> [[Kill Switch Mechanics]]</summary>
 
 ###  [[Puzzles]]
  * ### [[Rooms]]
@@ -12,5 +12,5 @@
 ### [[ITEMS]]
  * ###  [[HELD ITEMS]]
  * ### [[ENVIRONMENTAL ITEMS]]
-###[[Kill Switch|KILL SWITCH]]
+### [[Kill Switch|KILL SWITCH]]
 </details>
