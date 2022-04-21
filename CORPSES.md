@@ -1,1 +1,2 @@
-aa
+Corpses are [[bodies|BODIES]] after the player has pressed the [[kill switch|KILL SWITCH]], they will immediately collapse to the ground, and will activate certain [[held items|HELD ITEMS]].
+Corpses cannot be re-entered by the player, once a body becomes a corpse, it will remain as such until the completion of the [[level|LEVELS]].
