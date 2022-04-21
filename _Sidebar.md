@@ -16,8 +16,9 @@
 </details>
 <details>
  <summary> Team Information </summary>
- * ### [[OUR TEAM]]
+
+* ### [[OUR TEAM]]
  * ### [[BRAND IDENTITY]]
  * ### [[THE PLATFORM]]
- * ### [[SCHEDULING]]
+ * ### [[SCHEDULING|OUR SCHEDULE]]
 </details>
