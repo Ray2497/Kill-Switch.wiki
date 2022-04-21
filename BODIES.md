@@ -1,3 +1,3 @@
 Bodies refer to the [[player|PLAYER]] avatar, and is used to interact with the [[items|ITEMS]] within the [[room|ROOMS]], they are the only vessel with which the player can interact with the game world, 
 
-bodies can move at (SPEED TO BE BALANCED) jump (HEIGHT TO BE BALANCED) and can carry (1-2 balancing in discussion) [[held items|HELD ITEMS]] at once, and will continue to hold them even after being turned into [[corpses|CORPSES]], after the player presses the kill switch. 
+bodies can move at (SPEED TO BE BALANCED) jump (HEIGHT TO BE BALANCED) and can carry (1-2 balancing in discussion) [[held items|HELD ITEMS]] at once, and will continue to hold them even after being turned into [[corpses|CORPSES]], after the player presses the [[kill switch|KILL SWITCH]]. 
