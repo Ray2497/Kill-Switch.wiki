@@ -8,4 +8,4 @@ Kill Switch is a surrealist puzzle solving horror game, where you repeatedly die
 * [[THE PLATFORM]]
 * [[THE MACHINERY|Kill Switch Mechanics]]
 * [[BRAND IDENTITY]]
-* SCHEDULING
+* [[SCHEDULING|OUR SCHEDULE]]
