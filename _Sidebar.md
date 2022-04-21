@@ -14,3 +14,10 @@
  * ### [[ENVIRONMENTAL ITEMS]]
 ### [[Kill Switch|KILL SWITCH]]
 </details>
+<details
+ <summary> Team Information <summary>
+* [[OUR TEAM]]
+* [[BRAND IDENTITY]]
+* [[THE PLATFORM]]
+* [[SCHEDULING]]
+</details>
