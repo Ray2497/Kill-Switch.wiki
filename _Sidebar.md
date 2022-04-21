@@ -4,5 +4,5 @@
 ###  [[Puzzles]]
  * ###  [[Rooms]]
  * ### [[Levels]]
-### [[PLAYER]]
+### [[PRIYAM IS RAD|PLAYER]]
 ### [[page 2]]
