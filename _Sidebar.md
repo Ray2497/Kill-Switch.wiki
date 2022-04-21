@@ -1,6 +1,8 @@
 ### [[Home]]
  ***
-
+<details>
+<summary>How do I dropdown?</summary>
+</details>
 ###  [[Puzzles]]
  * ### [[Rooms]]
  * ### [[Levels]]
@@ -10,3 +12,4 @@
 ### [[ITEMS]]
  * ###  [[HELD ITEMS]]
  * ### [[ENVIRONMENTAL ITEMS]]
+</details>
