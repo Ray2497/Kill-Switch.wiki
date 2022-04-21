@@ -1,0 +1,8 @@
+Ethan Rivers - ID - 102567345 - Level Design, Game Balancing, Concept artist
+Raymond Choi - ID - 101602384 - 3D artist, Level producer 
+Luke - ID - 102656531 - Design, Character rigging, Artist
+Harry Tuxworth - ID - 100211899 - Producer, Documentation, Management
+Priyam Jain - ID - 102656531 - Writer, QA testing,
+Liam MacFarlane- ID - 103296174 - Programmer, Collision Meshing
+Theodore Ganatsos - ID - 102827670 - Unity Development, Physics developer
+Ben - ID - 102656531 - Programming, Unity Development
