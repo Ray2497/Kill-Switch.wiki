@@ -2,7 +2,7 @@
  ***
 <details>
 <summary>How do I dropdown?</summary>
-</details>
+
 ###  [[Puzzles]]
  * ### [[Rooms]]
  * ### [[Levels]]
