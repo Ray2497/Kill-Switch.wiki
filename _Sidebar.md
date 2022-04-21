@@ -2,11 +2,11 @@
  ***
 
 ###  [[Puzzles]]
- * ###  [[Rooms]]
+ * ### [[Rooms]]
  * ### [[Levels]]
-### [[Example name|PLAYER]]
- * ###  [[Rooms]]
- * ### [[Levels]]
+### [[player|PLAYER]]
+ * ###  [[CORPSES]]
+ * ### [[BODIES]]
 ### [[ITEMS]]
  * ###  [[HELD ITEMS]]
  * ### [[ENVIRONMENTAL ITEMS]]
