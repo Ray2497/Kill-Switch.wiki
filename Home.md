@@ -6,6 +6,6 @@ Kill Switch is a surrealist puzzle solving horror game, where you repeatedly die
 
 * OUR TEAM
 * THE PLATFORM
-* [[THE MACHINERY]]
+* [[THE MACHINERY|Kill Switch Mechanics]]
 * BRAND IDENTITY
 * SCHEDULING
