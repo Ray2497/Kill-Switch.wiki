@@ -12,4 +12,5 @@
 ### [[ITEMS]]
  * ###  [[HELD ITEMS]]
  * ### [[ENVIRONMENTAL ITEMS]]
+###[[Kill Switch|KILL SWITCH]]
 </details>
