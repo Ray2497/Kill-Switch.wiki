@@ -5,5 +5,8 @@
  * ###  [[Rooms]]
  * ### [[Levels]]
 ### [[Example name|PLAYER]]
-### [[page 2]]
-
+ * ###  [[Rooms]]
+ * ### [[Levels]]
+### [[ITEMS]]
+ * ###  [[HELD ITEMS]]
+ * ### [[ENVIRONMENTAL ITEMS]]
