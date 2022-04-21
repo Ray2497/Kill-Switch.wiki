@@ -4,6 +4,6 @@
 ###  [[Puzzles]]
  * ###  [[Rooms]]
  * ### [[Levels]]
-### [[PLAYER]]
+### [[Example name|PLAYER]]
 ### [[page 2]]
 
