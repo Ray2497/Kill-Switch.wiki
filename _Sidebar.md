@@ -1,7 +1,7 @@
 ### [[Home]]
  ***
 <details> 
- <summary>###  [[KILL SWITCH MECHANICS|Kill Switch Mechanics]]</summary>
+ <summary>[[KILL SWITCH MECHANICS|Kill Switch Mechanics]]</summary>
 
 ###  [[Puzzles]]
  * ### [[Rooms]]
