@@ -1,4 +1,5 @@
-Welcome to the Kill-Switch wiki!
+Welcome to the Kill-Switch wiki!<br>
+![image](https://user-images.githubusercontent.com/102196251/164883434-e4ced369-3b30-4afa-81a6-eb4d906a6821.png)
 
 ***
 
