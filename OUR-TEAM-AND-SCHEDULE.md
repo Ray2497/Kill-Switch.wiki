@@ -6,3 +6,5 @@
 * Liam MacFarlane- ID - 103296174 - Programmer, Collision Meshing
 * Theodore Ganatsos - ID - 102827670 - Unity Development, Physics developer
 * Ben - ID - 102656531 - Programming, Unity Development
+
+![GAM 30002 WEDNESDAY TEAM 2 SEMESTER 1 SCHEDULE](https://media.discordapp.net/attachments/956092005044322314/966591986989666324/SEM_1_PLAN.png?width=1440&height=450)
