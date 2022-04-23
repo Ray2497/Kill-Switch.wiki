@@ -1,5 +1,5 @@
 ### Game Designers
-* Luke - ID - 102656531 - Design, Character rigging, Artist
+* Luke Bushnell - ID - 102656531 - Design, Character rigging, Artist
 * Harry Tuxworth - ID - 100211899 - Producer, Documentation, Management
 * Ethan Rivers - ID - 102567345 - Level Design, Game Balancing, Concept artist 
 * Raymond Choi - ID - 101602384 - 3D artist, Level producer 
