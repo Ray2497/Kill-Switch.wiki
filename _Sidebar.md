@@ -1,8 +1,11 @@
 ## [[Home]]
- ***
-<details> 
- <summary> [[Kill Switch Mechanics]]</summary>
 <br>
+<details> 
+ <summary>Kill Switch Mechanics</summary>
+
+***
+[[What is Kill Switch?|Kill Switch Mechanics]]
+
   [[Puzzles]]
  * [[Rooms]]
  * [[Levels]]
