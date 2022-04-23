@@ -5,8 +5,8 @@ Welcome to the Kill-Switch wiki!<br>
 
 Kill Switch is a surrealist puzzle solving horror game, where you repeatedly die in order to solve puzzles, 
 
-* [[OUR TEAM]]
+* [[OUR TEAM|OUR TEAM AND SCHEDULE]]
 * [[THE PLATFORM]]
 * [[THE MACHINERY|Kill Switch Mechanics]]
 * [[BRAND IDENTITY]]
-* [[SCHEDULING|OUR SCHEDULE]]
+* [[SCHEDULING|OUR TEAM AND SCHEDULE]]
