@@ -6,3 +6,4 @@ The rooms are designed to be reminiscent of A hotel hallway, with endlessly repe
 
 some rooms may be connected to one another, and the player will complete multiple sequential rooms in order to complete a single [[level|LEVELS]].
 
+![Room Mockup](https://media.discordapp.net/attachments/951034372843270154/958710590455558224/gygjgyj.png)
