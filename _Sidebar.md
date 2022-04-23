@@ -2,7 +2,7 @@
  ***
 <details> 
  <summary> [[Kill Switch Mechanics]]</summary>
-
+<br>
   [[Puzzles]]
  * [[Rooms]]
  * [[Levels]]
