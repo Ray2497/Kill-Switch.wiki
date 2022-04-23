@@ -1,4 +1,4 @@
-### [[Home]]
+## [[Home]]
  ***
 <details> 
  <summary> [[Kill Switch Mechanics]]</summary>
@@ -14,11 +14,9 @@
  * ### [[ENVIRONMENTAL ITEMS]]
 ### [[Kill Switch|KILL SWITCH]]
 </details>
-<details>
- <summary> Team Information </summary>
-
+<br>
+## Team Information 
+***
 * ### [[OUR TEAM]]
- * ### [[BRAND IDENTITY]]
- * ### [[THE PLATFORM]]
- * ### [[SCHEDULING|OUR SCHEDULE]]
-</details>
+* ### [[BRAND IDENTITY]]
+* ### [[THE PLATFORM]] * ### [[SCHEDULING|OUR SCHEDULE]]
