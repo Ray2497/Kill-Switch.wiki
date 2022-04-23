@@ -3,20 +3,25 @@
 <details> 
  <summary> [[Kill Switch Mechanics]]</summary>
 
-###  [[Puzzles]]
- * ### [[Rooms]]
- * ### [[Levels]]
-### [[player|PLAYER]]
- * ###  [[CORPSES]]
- * ### [[BODIES]]
-### [[ITEMS]]
- * ###  [[HELD ITEMS]]
- * ### [[ENVIRONMENTAL ITEMS]]
-### [[Kill Switch|KILL SWITCH]]
+  [[Puzzles]]
+ * [[Rooms]]
+ * [[Levels]]
+
+ [[PLAYER]]
+ * [[CORPSES]]
+ * [[BODIES]]
+
+ [[ITEMS]]
+ * [[HELD ITEMS]]
+ * [[ENVIRONMENTAL ITEMS]]
+
+ [[Kill Switch|KILL SWITCH]]
 </details>
-<br>
-## Team Information 
+
 ***
-* ### [[OUR TEAM]]
-* ### [[BRAND IDENTITY]]
-* ### [[THE PLATFORM]] * ### [[SCHEDULING|OUR SCHEDULE]]
+
+Team Information 
+* [[OUR TEAM|OUR TEAM AND SCHEDULE]]
+* [[BRAND IDENTITY]]
+* [[THE PLATFORM]] 
+* [[SCHEDULING|OUR TEAM AND SCHEDULE]]
