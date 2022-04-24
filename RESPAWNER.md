@@ -1,0 +1,2 @@
+The respawn tube is an [[environmental item|ENVIRONMENTAL ITEMS]] which creates [[bodies|BODIES]] for the player to inhabit, after they turn their body into a [[corpse|CORPSES]], they are designed to be something which evokes the idea of rematerialization, only for it to be revealed that it was an illusion for the [[player|PLAYER]], as a later level shows fresh bodies being brought up to the chamber by conveyor belt.
+![Respawn tube](https://media.discordapp.net/attachments/951034372843270154/963275614222155826/Tubecon.jpg?width=613&height=613)
