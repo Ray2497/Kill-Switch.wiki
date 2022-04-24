@@ -1,3 +1,3 @@
-The Player, takes on the role of the protagonist, solving [[puzzles]] using [[Bodies]], [[Corpses]], [[Held Items]] and [[Environmental Items]]. 
+The Player takes on the role of the protagonist, solving [[puzzles]] using [[Bodies]], [[Corpses]], [[Held Items]] and [[Environmental Items]]. 
 
-They take control of an unnamed person, who has the ability to take over the consciousness of other players, although it is initially shown and implied to be the ability to respawn, their actions are the same as the player character, the player character, much like the bodies they possess, have no agency over the game world.
+They take control of an unnamed person who has the ability to take over the consciousness of other bodies, although it is initially shown and implied to be the ability to respawn, their actions are the same as the player character, the player character, much like the bodies they possess, have no agency over the game world.
