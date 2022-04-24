@@ -1,3 +1,0 @@
-A Gear Box is an [[Environmental Item|ENVIRONMENTAL ITEMS]] which controls certain puzzles. A [[Corpse|CORPSES]] can be placed into the gears, jamming it temporarily and stopping the movement of all connected machinery. 
-The corpse will be destroyed after the time is up and the Gear Box will resume working. A corpse can be removed from and placed back into the Gear Box by the [[player|PLAYER]], which will reset the timer and allows the player to correct a timing mistake without waiting.
-![image](https://user-images.githubusercontent.com/102196251/164970137-15229e7b-dd0d-48c9-b6e8-c0d2687fb044.png)
