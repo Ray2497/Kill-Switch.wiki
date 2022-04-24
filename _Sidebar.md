@@ -19,7 +19,7 @@
  * [[ENVIRONMENTAL ITEMS]]
 
  [[Kill Switch|KILL SWITCH]] <br>
-[[room mockups]]
+[[Room mockups]]
 </details>
 
 ***
