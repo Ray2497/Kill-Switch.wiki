@@ -1,1 +1,1 @@
-Kill switch is a Core [[mechanic|Kill Switch Mechanics]] in the game [[Kill Switch|Home]] which refers to the [[player's|PLAYER]] ability to instantly turn the [[body|BODIES]] in their posession into a [[corpse|CORPSES]].
+The Kill Switch is a core [[mechanic|Kill Switch Mechanics]] in the game [[Kill Switch|Home]] which refers to the [[player's|PLAYER]] ability to instantly turn the [[body|BODIES]] in their posession into a [[corpse|CORPSES]].
