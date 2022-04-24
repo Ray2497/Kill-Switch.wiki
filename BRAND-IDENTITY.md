@@ -4,7 +4,7 @@ Kill Switch is a puzzle platforming game with a heavy focus on existentialist ho
 
 
 # What kinds of concepts and emotions do you aim to associate with the brand?
-The brand aims to associate emotions of curiosity, solitude, unease, mild aggression and mild anxiety.
+The brand aims to associate emotions of curiosity the need to know more about the world the player finds themselves in mixed with the crushing solitude as they wander the seemingly endless halls, for no benefit other than the occasional music cues signaling a level victory, the growing sense of unease as players learn more of their predicament, and things around them go haywire, all mixed with the mild aggression found in most puzzle platformer games and the mild anxiety as the player must continue to sacrifice more lives for ultimately nothing.
 
 # In this instance the brand is simultaneously the game, the developer and the publisher, who all may convey very particular characteristics that you wish to leverage.
 The characteristics that we feel convey the core idea of Kill Switch
