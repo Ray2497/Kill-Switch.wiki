@@ -1,4 +1,5 @@
-Environmental items refer to items within a [[room|ROOMS]] which are used to solve [[puzzles|PUZZLES]], they can be interacted with by the [[player|PLAYER]] in order to solve the puzzles. 
+Environmental items refer to [[items|ITEMS]] within a [[room|ROOMS]] which are used to solve [[puzzles|PUZZLES]].
+These items can be interacted with by the [[player|PLAYER]] in order to solve the puzzles. 
 
 ENVIRONMENTAL ITEMS INCLUDE
 (LIST TO BE UPDATED AS GAME PROGRESS INCREASES)
