@@ -1,1 +1,1 @@
-NOTE: THE WIKI CAN BE MORE EFFICIENTLY NAVIGATED THROUGH THE USE OF THE SIDEBAR.
+NOTE: The wiki can be more efficiently navigated through the use of the sidebar
