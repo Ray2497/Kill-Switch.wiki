@@ -18,7 +18,7 @@
  * [[HELD ITEMS]]
  * [[ENVIRONMENTAL ITEMS]]
 
- [[Kill Switch|KILL SWITCH]]
+ [[Kill Switch|KILL SWITCH]] <br>
 [[room mockups]]
 </details>
 
