@@ -1,9 +1,3 @@
-Gear box is a [[held item|HELD ITEMS]] to be held by a [[body | Bodies]] which activates when in a (DISTANCE TO BE BALANCED) metre proximity to certain [[environmental items]], which activate additional effects. 
-
-gear boxes can still be activated after a body becomes a [[corpse | Corpses]], <br>
-(NOTE: THIS LIST IS STILL UNDER CONSTRUCTION, AND WILL EXPAND AS DEVELOPMENT CONTINUES) <br>
-GEAR BOXES CAN BE USED ON THE FOLLOWING ENVIRONMENTAL ITEMS
-
-***
-
-[[GEARBOX GRINDER]]
+A Gear Box is an [[Environmental Item|ENVIRONMENTAL ITEMS]] which controls certain puzzles. A [[Corpse|CORPSES]] can be placed into the gears, jamming it temporarily and stopping the movement of all connected machinery. 
+The corpse will be destroyed after the time is up and the Gear Box will resume working. A corpse can be removed from and placed back into the Gear Box by the [[player|PLAYER]], which will reset the timer and allows the player to correct a timing mistake without waiting."
+![image](https://user-images.githubusercontent.com/102196251/164970137-15229e7b-dd0d-48c9-b6e8-c0d2687fb044.png)
