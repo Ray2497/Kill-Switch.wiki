@@ -10,3 +10,4 @@
 * Ben - ID - 102656531 - Programming, Unity Development
 
 ![GAM 30002 WEDNESDAY TEAM 2 SEMESTER 1 SCHEDULE](https://media.discordapp.net/attachments/956092005044322314/966591986989666324/SEM_1_PLAN.png?width=1440&height=450)
+(Note, due to limitations with gantt chart, breaks in workflow were unable to be added, to compensate, additional work days have been added to certain tasks)
