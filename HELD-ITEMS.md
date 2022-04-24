@@ -3,6 +3,5 @@ some items are active while held by a body, other items activate only when being
 
 (NOTE: THIS LIST IS STILL UNDER CONSTRUCTION, AND WILL EXPAND AS DEVELOPMENT CONTINUES)
 -HELD ITEMS INCLUDE
-* [[gravity well|GRAVITY WELL]]
-* [[battery pack|BATTERY PACK]]
-* [[gear box|GEAR BOX]]
+* [[Gravity well|GRAVITY WELL]]
+* [[Battery pack|BATTERY PACK]]
