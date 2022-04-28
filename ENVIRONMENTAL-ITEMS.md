@@ -1,9 +1,11 @@
-Environmental items refer to [[items|ITEMS]] within a [[room|ROOMS]] which are used to solve [[puzzles|PUZZLES]].
-These items can be interacted with by the [[player|PLAYER]] in order to solve the puzzles. 
+Environmental items refer to [[items|ITEMS]] within a [[room|ROOMS]] which are a part of a [[puzzle|PUZZLES]], or used to solve them.
+These items can be interacted with by the [[player|PLAYER]]. 
 
 ENVIRONMENTAL ITEMS INCLUDE
 (LIST TO BE UPDATED AS GAME PROGRESS INCREASES)
 * [[Respawn tube|RESPAWNER]]
+* [[Pressure Buttons|PRESSURE BUTTONS]]
+* [[Spike Layer|SPIKE LAYER]]
 * [[Buzz Saws|BUZZ SAW]]
 * [[Meat Grinder|MEAT GRINDER]]
 
