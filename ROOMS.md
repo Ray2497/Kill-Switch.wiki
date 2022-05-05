@@ -9,10 +9,13 @@ Some rooms may be connected to one another, and the player will complete multipl
 <summary>
 ROOMS LIST
 </summary>
-[[Room 1|ROOM 1]]
-[[Room 2|ROOM 2]]
-[[Room 3|ROOM 3]]
-[[Room 4|ROOM 4]]
-
+> Level 1
+* [[Room 1|ROOM 1]]
+* [[Room 2|ROOM 2]]
+* [[Room 3|ROOM 3]]
+> Level 2
+* [[Room 4|ROOM 4]]
+* [[Room 5|ROOM 5]]
+* [[Room 6|ROOM 6]]
 
 </details>
