@@ -1,0 +1,1 @@
+Spike Layers are an [[Environmental item|ENVIRONMENTAL ITEMS]] which will instantly turn any [[body|BODIES]] that touches it into a [[corpse|CORPSES]]
