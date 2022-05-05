@@ -8,8 +8,10 @@ Some rooms may be connected to one another, and the player will complete multipl
 <details>
 <summary>
 ROOMS LIST
-</summary>
 
+
+</summary>
+<br>
  Level 1
 
 * [[Room 1|ROOM 1]]
