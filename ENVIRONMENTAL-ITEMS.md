@@ -4,7 +4,7 @@ These items can be interacted with by the [[player|PLAYER]].
 ENVIRONMENTAL ITEMS INCLUDE
 (LIST TO BE UPDATED AS GAME PROGRESS INCREASES)
 * [[Respawn tube|RESPAWNER]]
-* [[Walls|WALLS]]
+* [[Walls|WALL]]
 * [[Pressure Buttons|PRESSURE BUTTONS]]
 * [[Spike Layer|SPIKE LAYER]]
 * [[Buzz Saws|BUZZ SAW]]
