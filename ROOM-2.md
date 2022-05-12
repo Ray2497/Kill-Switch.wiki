@@ -4,9 +4,9 @@ Room 2 is the 2nd [[room|ROOMS]] of [[level|LEVELS]] 1,
 Room 2 guide:
 </summary>
 
-1. Walk onto the spike layer, towards the open door,
-1. Walk over the [[corpse|CORPSES]] towards the door
-1. Repeat step 2 until you've made it to the other end of the spike layer
+1. Walk towards the [[Pressure Button|PRESSURE BUTTONS]]
+1. Press the [[kill switch|KILL SWITCH]]
+1. Pick up the [[Corpse|CORPSES]] and place it onto the pressure button
 1. Walk through the door
 </details>
 
@@ -15,7 +15,7 @@ Room 2 guide:
 Room 2 has the following [[environmental items|ENVIRONMENTAL ITEMS]]
 </summary>
 
-* [[Spike Layer|SPIKE LAYER]]
+* [[Pressure Button|PRESSURE BUTTONS]]
 * [[Respawner|RESPAWNER]]
 
 </details>
